@@ -1,0 +1,55 @@
+// Header Block (BEM: .header)
+.header {
+  padding: 20px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  transition: all 0.3s ease;
+
+  &.is-scrolled {
+    background-color: var(--light-color);
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  @include mobile {
+    padding: 15px 0;
+  }
+
+  // Header content element
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  // Header logo element
+  &__logo {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--dark-color);
+    transition: opacity 0.3s ease;
+
+    &:hover {
+      opacity: 0.7;
+    }
+
+    &:focus {
+      outline: 2px solid var(--pink-color);
+      outline-offset: 4px;
+    }
+  }
+
+  // Header logo text element
+  &__logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    @include mobile {
+      font-size: 20px;
+    }
+  }
+}

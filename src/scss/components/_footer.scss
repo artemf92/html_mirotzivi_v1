@@ -1,0 +1,144 @@
+// Footer Block (BEM: .footer)
+.footer {
+  padding: 38px 0;
+  background-color: var(--gray-dark);
+  background-image: url('../img/bg-footer.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: var(--light-color);
+
+  @include tablet {
+    padding: 50px 0 25px;
+  }
+
+  @include mobile {
+    padding: 40px 0 20px;
+  }
+
+  // Footer content element
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    text-align: center;
+
+    @include mobile {
+      gap: 30px;
+    }
+  }
+
+  // Footer contact element
+  &__contact {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  // Footer title element
+  &__title {
+    margin: 0 0 6px;
+    font-size: 30px;
+    line-height: 1.5;
+    font-weight: 700;
+    text-transform: uppercase;
+
+    @include mobile {
+      font-size: 20px;
+    }
+  }
+
+  // Footer phone element
+  &__phone {
+    font-size: 30px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: var(--light-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--pink-color);
+    }
+
+    &:focus {
+      outline: 2px solid var(--pink-color);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    @include mobile {
+      font-size: 20px;
+    }
+  }
+
+  // Footer social element
+  &__social {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+    @include mobile {
+      gap: 15px;
+    }
+  }
+
+  // Footer social link element
+  &__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    color: var(--yellow-color);
+    border: 1px solid var(--yellow-color);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+
+    &:hover {
+      color: var(--light-color);
+      border-color: var(--pink-color);
+      color: var(--pink-color);
+
+      .footer__social-icon {
+        fill: var(--pink-color);
+      }
+    }
+
+    &:focus {
+      outline: 2px solid var(--yellow-color);
+      outline-offset: 4px;
+    }
+
+    @include mobile {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  // Footer social icon element
+  &__social-icon {
+    width: 24px;
+    height: 24px;
+    fill: var(--yellow-color);
+  }
+
+  // Footer copyright element
+  &__copyright {
+    margin-top: 20px;
+  }
+
+  // Footer copyright text element
+  &__copyright-text {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+
+    @include mobile {
+      font-size: 12px;
+    }
+  }
+}
+

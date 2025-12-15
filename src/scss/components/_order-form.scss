@@ -1,0 +1,275 @@
+// Order Form Section Block (BEM: .order-form)
+.order-form {
+  padding: 30px 0 80px;
+
+  @include tablet {
+    padding: 60px 0;
+  }
+
+  @include mobile {
+    padding: 40px 0;
+  }
+
+  // Order form title element
+  &__title {
+    margin: 0 0 15px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--dark-color);
+    text-align: center;
+    text-transform: uppercase;
+
+    @include tablet {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    @include mobile {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+  }
+
+  // Order form content element
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    background-color: var(--light-color);
+    border: 1px solid var(--gray-light);
+    border-radius: 20px;
+    padding: 36px 32px;
+
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+
+  // Order form form element
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  // Order form field element
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+  }
+
+  // Order form label element
+  &__label {
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    font-size: 16px;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+    padding: 0 5px;
+    transition: all 0.3s ease;
+
+    span {
+      color: var(--pink-color);
+    }
+
+    &--active {
+      top: -8px;
+    }
+  }
+
+  // Order form input element
+  &__input {
+    padding: 21px 16px;
+    font-size: 16px;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+    border: 2px solid var(--gray-light);
+    border-radius: 1000px;
+    transition: border-color 0.3s ease;
+
+    &:focus {
+      outline: none;
+      border-color: var(--pink-color);
+    }
+
+    &::placeholder {
+      color: var(--text-light);
+    }
+  }
+
+  // Order form textarea element
+  &__textarea {
+    padding: 12px 16px;
+    font-size: 16px;
+    font-family: inherit;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+    border: 2px solid #e0e0e0;
+    border-radius: 20px;
+    resize: vertical;
+    min-height: 120px;
+    transition: border-color 0.3s ease;
+
+    &:focus {
+      outline: none;
+      border-color: var(--pink-color);
+    }
+
+    &::placeholder {
+      color: var(--text-light);
+    }
+  }
+
+  // Order form checkboxes element
+  &__checkboxes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .custom-checkbox {
+      @include custom-checkbox;
+    }
+
+    .tooltip {
+      svg {
+        width: 16px;
+        height: 16px;
+        fill: var(--pink-color);
+      }
+    }
+  }
+
+  // Order form checkbox element
+  &__checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+  }
+
+
+
+  // Order form checkbox input element
+  &__checkbox-input {
+    margin-top: 4px;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  // Order form checkbox text element
+  &__checkbox-text {
+    flex: 1;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--dark-color);
+  }
+
+  // Order form checkbox info element
+  &__checkbox-info {
+    font-size: 16px;
+    color: var(--pink-color);
+    cursor: help;
+  }
+
+  // Order form summary title element
+  &__summary-title {
+    margin: 0 0 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark-color);
+  }
+
+  // Order form summary items element
+  &__summary-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  // Order form summary item element
+  &__summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  // Order form summary name element
+  &__summary-name {
+    font-size: 16px;
+    color: var(--dark-color);
+  }
+
+  // Order form summary price element
+  &__summary-price {
+    font-size: 16px;
+    color: var(--dark-color);
+  }
+
+  // Order form summary total element
+  &__summary-total {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  // Order form summary total label element
+  &__summary-total-label {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark-color);
+  }
+
+  // Order form summary total price element
+  &__summary-total-price {
+    font-size: 16px;
+    color: var(--dark-color);
+  }
+
+  // Order form summary monthly element
+  &__summary-monthly {
+    margin-bottom: 24px;
+  }
+
+  // Order form summary monthly label element
+  &__summary-monthly {
+    line-height: 1.4;
+    .custom-checkbox {
+      @include custom-checkbox;
+    }
+  }
+
+  // Order form submit element
+  &__submit {
+    padding: 18px;
+    font-size: 18px;
+  }
+
+  // Order form summary total amount element
+  &__summary-total-amount {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  // Order form summary total amount price element
+  &__summary-total-amount-price {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--dark-color);
+  }
+}
+

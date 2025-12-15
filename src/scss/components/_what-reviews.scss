@@ -1,0 +1,235 @@
+// What Reviews Section Block (BEM: .what-reviews)
+.what-reviews {
+  padding: 130px 0;
+  background-image: url('../img/bg1.png');
+  position: relative;
+
+  @include tablet {
+    padding: 60px 0;
+  }
+
+  @include mobile {
+    padding: 40px 0;
+  }
+
+  // What reviews title element
+  &__title {
+    margin: 0 0 60px;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--dark-color);
+    text-align: center;
+    text-transform: uppercase;
+
+    @include tablet {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    @include mobile {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+  }
+
+  // What reviews content element
+  &__content {
+
+    &::before {
+      content: '';
+      display: block;
+      width: 278px;
+      height: 556px;
+      background-image: url("data:image/svg+xml,%3Csvg width='286' height='564' viewBox='0 0 286 564' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M281.827 560.154C128.111 560.154 3.5 435.543 3.5 281.827C3.5 128.112 128.111 3.5 281.827 3.5' stroke='%23B33170' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E%0A");
+      background-repeat: no-repeat;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+
+  // What reviews list element
+  &__list {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    gap: 30px;
+
+    @include mobile {
+      gap: 20px;
+    }
+  }
+
+  // What reviews item element
+  &__item {
+    display: flex;
+    gap: 20px;
+    flex-direction: row-reverse;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+
+    &--1 {
+      top: 32px;
+      left: 0;
+      align-items: flex-start;
+    }
+
+    &--2 {
+      top: -24px;
+      left: -160px;
+    }
+
+    &--3 {
+      top: -24px;
+      left: -260px;
+    }
+
+    &--4 {
+      top: 0;
+      left: -260px;
+    }
+
+    &--5 {
+      top: 24px;
+      left: -190px;
+    }
+
+    &--6 {
+      top: -12px;
+      left: -24px;
+    }
+  }
+
+  // What reviews item icon element
+  &__item-icon {
+    flex-shrink: 0;
+    width: 90px;
+    height: 90px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--yellow-color);
+    outline: 9px solid var(--pink-color);
+
+    @include mobile {
+      width: 50px;
+      height: 50px;
+    }
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  // What reviews item text element
+  &__item-text {
+    margin: 0;
+    max-width: 260px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--dark-color);
+    text-align: right;
+
+    @include mobile {
+      font-size: 14px;
+    }
+  }
+
+  // What reviews visual element
+  &__visual {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 38px;
+  }
+
+  // What reviews illustration element
+  &__illustration {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 1;
+    background-color: var(--yellow-color);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+
+    @include mobile {
+      max-width: 300px;
+      padding: 30px;
+    }
+  }
+
+  // What reviews phone element
+  &__phone {
+    width: 100%;
+    max-width: 200px;
+    aspect-ratio: 9/16;
+    background-color: var(--light-color);
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  }
+
+  // What reviews phone screen element
+  &__phone-screen {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--pink-light) 0%, var(--yellow-light) 100%);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  // What reviews phone stars element
+  &__phone-stars {
+    font-size: 32px;
+    color: var(--yellow-color);
+    letter-spacing: 4px;
+  }
+
+  // What reviews phone text element
+  &__phone-text {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark-color);
+    text-align: center;
+  }
+
+  // What reviews conclusion element
+  &__conclusion {
+    margin: 80px 0 0;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--dark-color);
+    text-align: center;
+
+    @include mobile {
+      font-size: 18px;
+    }
+  }
+}
+

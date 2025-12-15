@@ -1,0 +1,226 @@
+// Hero Section Block (BEM: .hero)
+.hero {
+  padding: 80px 0;
+  background-image: url('../img/hero-bg.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: top right;
+
+  @include tablet {
+    padding: 60px 0;
+  }
+
+  @include mobile {
+    padding: 40px 0;
+  }
+
+  // Hero content element
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+
+  // Hero text element
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  // Hero title element
+  &__title {
+    margin: 0;
+    font-size: 37px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--dark-color);
+    text-transform: uppercase;
+
+    @include tablet {
+      font-size: 36px;
+    }
+
+    @include mobile {
+      font-size: 28px;
+    }
+  }
+
+  // Hero subtitle element
+  &__subtitle {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--dark-color);
+    text-transform: uppercase;
+
+    @include mobile {
+      font-size: 16px;
+    }
+  }
+
+  // Hero stats element
+  &__stats {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    border-left: 4px solid var(--pink-color);
+  }
+
+  // Hero stats text element
+  &__stats-text {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--dark-color);
+
+    @include mobile {
+      font-size: 14px;
+    }
+  }
+
+  // Hero features element
+  &__features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  // Hero feature element
+  &__feature {
+    max-width: 165px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  // Hero feature icon element
+  &__feature-icon {
+    // flex-shrink: 0;
+    // width: 40px;
+    // height: 40px;
+  }
+
+  // Hero feature text element
+  &__feature-text {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--dark-color);
+
+    @include mobile {
+      font-size: 14px;
+    }
+  }
+
+  // Hero button element
+  &__btn {
+    align-self: flex-start;
+    margin-top: 10px;
+  }
+
+  // Hero visual element
+  &__visual {
+    position: relative;
+  }
+
+  // Hero card element
+  &__card {
+    background-color: var(--light-color);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  }
+
+  // Hero card search element
+  &__card-search {
+    position: relative;
+    margin-bottom: 20px;
+  }
+
+  // Hero card input element
+  &__card-input {
+    width: 100%;
+    padding: 12px 40px 12px 16px;
+    font-size: 14px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+
+    &:focus {
+      outline: none;
+      border-color: var(--pink-color);
+    }
+  }
+
+  // Hero card search icon element
+  &__card-search-icon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light);
+    pointer-events: none;
+  }
+
+  // Hero card results element
+  &__card-results {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  // Hero card item element
+  &__card-item {
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e0e0e0;
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+
+  // Hero card title element
+  &__card-title {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--dark-color);
+  }
+
+  // Hero card rating element
+  &__card-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  // Hero card stars element
+  &__card-stars {
+    font-size: 14px;
+    color: var(--yellow-color);
+    letter-spacing: 2px;
+  }
+
+  // Hero card reviews element
+  &__card-reviews {
+    font-size: 12px;
+    color: var(--text-light);
+  }
+}
+

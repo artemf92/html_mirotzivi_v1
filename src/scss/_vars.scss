@@ -1,0 +1,21 @@
+// если вы хотите использовать sass-переменные - удалите root
+// colors
+:root {
+  // base
+  --font-family: "Rubik", sans-serif;
+  --content-width: 1200px;
+  --container-offset: 15px;
+  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+
+  // colors
+  --light-color: #fff;
+  --dark-color: #141414;
+  --pink-color: #D42B7D;
+  --pink-light: #ff61ad;
+  --yellow-color: #FFCF00;
+  --yellow-light: #fff8dc;
+  --gray-dark: #C0C0C0;
+  --gray-light: #E0E0E0;
+  --text-color: #141414;
+  --text-light: #C0C0C0;
+}

@@ -1,0 +1,16 @@
+// базовые подключения
+@import "vars";
+@import "mixins";
+@import "fonts";
+@import "settings";
+
+// подключения компонентов страницы
+@import "./components/header";
+@import "./components/hero";
+@import "./components/why-reviews";
+@import "./components/what-reviews";
+@import "./components/packages";
+@import "./components/order-form";
+@import "./components/faq";
+@import "./components/footer";
+@import "./components/btn";
