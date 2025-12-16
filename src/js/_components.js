@@ -7,6 +7,7 @@ import initHeader from './components/header.js';
 import initPackages from './components/packages.js';
 import initScroll from './components/scroll.js';
 import initOrderForm from './components/order-form.js';
+import initWhyReviewsTabs from './components/why-reviews.js';
 
 // Initialize all components
 const initComponents = () => {
@@ -15,6 +16,7 @@ const initComponents = () => {
   initPackages();
   initScroll();
   initOrderForm();
+  initWhyReviewsTabs();
 };
 
 // Run on DOM ready

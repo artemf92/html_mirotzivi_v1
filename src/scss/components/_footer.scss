@@ -123,6 +123,11 @@
     width: 24px;
     height: 24px;
     fill: var(--yellow-color);
+
+    @include mobile {
+      width: 16px;
+      height: 16px;
+    }
   }
 
   // Footer copyright element

@@ -8,10 +8,17 @@
 
   @include tablet {
     padding: 60px 0;
+    background-size: cover;
+    background-position: center;
+  }
+
+  @include small-tablet {
+    padding: 40px 0;
   }
 
   @include mobile {
-    padding: 40px 0;
+    padding: 60px 0 40px;
+    background-image: none;
   }
 
   // Hero content element
@@ -21,7 +28,7 @@
     gap: 20px;
     align-items: center;
 
-    @include tablet {
+    @include small-tablet {
       grid-template-columns: 1fr;
       gap: 40px;
     }
@@ -93,6 +100,21 @@
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 20px;
+
+    @include big-desktop {
+      gap: 15px;
+    }
+
+    @include small-tablet {
+      justify-content: center;
+      gap: 30px;
+    }
+
+    @include mobile {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
   }
 
   // Hero feature element
@@ -103,6 +125,23 @@
     align-items: center;
     text-align: center;
     gap: 15px;
+
+    @include big-desktop {
+      max-width: 150px;
+    }
+
+    @include small-tablet {
+      max-width: 200px;
+      background-color: #fff;
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    @include mobile {
+      max-width: 100%;
+      width: 100%;
+    }
   }
 
   // Hero feature icon element
@@ -129,11 +168,35 @@
   &__btn {
     align-self: flex-start;
     margin-top: 10px;
+
+    @include small-tablet {
+      align-self: center;
+    }
   }
 
   // Hero visual element
   &__visual {
     position: relative;
+
+    @include small-tablet {
+      display: none;
+    }
+  }
+
+  // Hero visual image element
+  &__visual-img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+
+    @include small-tablet {
+      max-width: 500px;
+    }
+
+    @include mobile {
+      max-width: 100%;
+    }
   }
 
   // Hero card element
