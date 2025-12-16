@@ -2,14 +2,14 @@
 .hero {
   padding: 80px 0;
   background-image: url('../img/hero-bg.png');
-  background-repeat: no-repeat;
-  background-size: contain;
   background-position: top right;
+  background-size: contain;
+  background-repeat: no-repeat;
 
   @include tablet {
     padding: 60px 0;
-    background-size: cover;
     background-position: center;
+    background-size: cover;
   }
 
   @include small-tablet {
@@ -24,9 +24,9 @@
   // Hero content element
   &__content {
     display: grid;
+    align-items: center;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
-    align-items: center;
 
     @include small-tablet {
       grid-template-columns: 1fr;
@@ -44,11 +44,11 @@
   // Hero title element
   &__title {
     margin: 0;
-    font-size: 37px;
     font-weight: 700;
+    font-size: 37px;
     line-height: 1.2;
-    color: var(--dark-color);
     text-transform: uppercase;
+    color: var(--dark-color);
 
     @include tablet {
       font-size: 36px;
@@ -62,11 +62,11 @@
   // Hero subtitle element
   &__subtitle {
     margin: 0;
-    font-size: 16px;
     font-weight: 600;
+    font-size: 16px;
     line-height: 1.4;
-    color: var(--dark-color);
     text-transform: uppercase;
+    color: var(--dark-color);
 
     @include mobile {
       font-size: 16px;
@@ -75,17 +75,17 @@
 
   // Hero stats element
   &__stats {
+    border-left: 4px solid var(--pink-color);
+    border-radius: 12px;
     padding: 20px;
     background-color: rgba(255, 255, 255, 0.8);
-    border-radius: 12px;
-    border-left: 4px solid var(--pink-color);
   }
 
   // Hero stats text element
   &__stats-text {
     margin: 0;
-    font-size: 16px;
     font-weight: 600;
+    font-size: 16px;
     line-height: 1.5;
     color: var(--dark-color);
 
@@ -119,10 +119,10 @@
 
   // Hero feature element
   &__feature {
-    max-width: 165px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    max-width: 165px;
     text-align: center;
     gap: 15px;
 
@@ -131,16 +131,16 @@
     }
 
     @include small-tablet {
-      max-width: 200px;
-      background-color: #fff;
       border-radius: 16px;
       padding: 16px;
+      max-width: 200px;
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      background-color: #fff;
     }
 
     @include mobile {
-      max-width: 100%;
       width: 100%;
+      max-width: 100%;
     }
   }
 
@@ -154,8 +154,8 @@
   // Hero feature text element
   &__feature-text {
     margin: 0;
-    font-size: 16px;
     font-weight: 400;
+    font-size: 16px;
     line-height: 1.4;
     color: var(--dark-color);
 
@@ -201,10 +201,10 @@
 
   // Hero card element
   &__card {
-    background-color: var(--light-color);
     border-radius: 16px;
     padding: 24px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    background-color: var(--light-color);
   }
 
   // Hero card search element
@@ -215,13 +215,13 @@
 
   // Hero card input element
   &__card-input {
-    width: 100%;
-    padding: 12px 40px 12px 16px;
-    font-size: 14px;
     border: 2px solid #e0e0e0;
     border-radius: 8px;
-    background-color: var(--light-color);
+    padding: 12px 40px 12px 16px;
+    width: 100%;
+    font-size: 14px;
     color: var(--dark-color);
+    background-color: var(--light-color);
 
     &:focus {
       outline: none;
@@ -234,8 +234,8 @@
     position: absolute;
     right: 12px;
     top: 50%;
-    transform: translateY(-50%);
     color: var(--text-light);
+    transform: translateY(-50%);
     pointer-events: none;
   }
 
@@ -248,8 +248,8 @@
 
   // Hero card item element
   &__card-item {
-    padding-bottom: 16px;
     border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 16px;
 
     &:last-child {
       border-bottom: none;
@@ -260,8 +260,8 @@
   // Hero card title element
   &__card-title {
     margin: 0 0 8px;
-    font-size: 14px;
     font-weight: 600;
+    font-size: 14px;
     line-height: 1.4;
     color: var(--dark-color);
   }
@@ -276,8 +276,8 @@
   // Hero card stars element
   &__card-stars {
     font-size: 14px;
-    color: var(--yellow-color);
     letter-spacing: 2px;
+    color: var(--yellow-color);
   }
 
   // Hero card reviews element

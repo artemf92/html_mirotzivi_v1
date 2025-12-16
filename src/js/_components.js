@@ -8,9 +8,11 @@ import initPackages from './components/packages.js';
 import initScroll from './components/scroll.js';
 import initOrderForm from './components/order-form.js';
 import initWhyReviewsTabs from './components/why-reviews.js';
+import initAOS from './components/aos.js';
 
 // Initialize all components
 const initComponents = () => {
+  initAOS();
   initFAQ();
   initHeader();
   initPackages();

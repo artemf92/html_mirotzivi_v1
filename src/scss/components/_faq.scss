@@ -13,35 +13,35 @@
 
   // FAQ title element
   &__title {
+    position: relative;
     margin: 0 0 45px;
-    font-size: 30px;
     font-weight: 700;
+    font-size: 30px;
     line-height: 1.2;
-    color: var(--dark-color);
     text-align: center;
     text-transform: uppercase;
-    position: relative;
+    color: var(--dark-color);
 
     &::after {
       content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -10px;
       display: block;
       width: 77px;
       height: 4px;
       background-color: var(--yellow-color);
-      position: absolute;
-      bottom: -10px;
-      left: 50%;
       transform: translateX(-50%);
     }
 
     @include tablet {
-      font-size: 32px;
       margin-bottom: 40px;
+      font-size: 32px;
     }
 
     @include mobile {
-      font-size: 24px;
       margin-bottom: 30px;
+      font-size: 24px;
     }
   }
 
@@ -49,25 +49,25 @@
   &__list {
     display: flex;
     flex-direction: column;
-    gap: 14px;
-    max-width: 1130px;
     margin: 0 auto;
+    max-width: 1130px;
+    gap: 14px;
   }
 
   // FAQ item element
   &__item {
-    background-color: var(--light-color);
+    overflow: hidden;
     border: 1px solid var(--gray-light);
     border-radius: 20px;
-    overflow: hidden;
+    background-color: var(--light-color);
 
     // Active modifier (when answer is visible)
     &--active {
       border-color: var(--pink-color);
 
       .faq__answer {
-        max-height: 1000px;
         padding: 20px 24px;
+        max-height: 1000px;
         opacity: 1;
       }
 
@@ -79,19 +79,19 @@
 
   // FAQ question element
   &__question {
-    width: 100%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    border: none;
     padding: 20px 24px;
-    font-size: 18px;
+    width: 100%;
     font-weight: 600;
+    font-size: 18px;
     text-align: left;
     color: var(--dark-color);
     background-color: transparent;
-    border: none;
-    cursor: pointer;
     transition: background-color 0.3s ease;
+    cursor: pointer;
 
     &:hover {
       background-color: var(--gray-light);
@@ -111,24 +111,24 @@
 
   // FAQ question icon element
   &__question-icon {
-    flex-shrink: 0;
-    width: 30px;
-    height: 30px;
     display: flex;
+    flex-shrink: 0;
     align-items: center;
     justify-content: center;
-    font-size: 24px;
-    font-weight: 300;
-    color: var(--pink-color);
     border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-weight: 300;
+    font-size: 24px;
+    color: var(--pink-color);
     transition: transform 0.3s ease;
   }
 
   // FAQ answer element
   &__answer {
-    max-height: 0;
-    padding: 0 24px;
     overflow: hidden;
+    padding: 0 24px;
+    max-height: 0;
     opacity: 0;
     transition: max-height 0.3s ease, padding 0.3s ease, opacity 0.3s ease;
 
@@ -145,8 +145,8 @@
     line-height: 1.4;
 
     @include mobile {
-      font-size: 14px;
       padding-bottom: 16px;
+      font-size: 14px;
     }
   }
 }

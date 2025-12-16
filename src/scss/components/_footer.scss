@@ -1,12 +1,12 @@
 // Footer Block (BEM: .footer)
 .footer {
   padding: 38px 0;
-  background-color: var(--gray-dark);
-  background-image: url('../img/bg-footer.png');
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
   color: var(--light-color);
+  background-image: url('../img/bg-footer.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: var(--gray-dark);
 
   @include tablet {
     padding: 50px 0 25px;
@@ -20,9 +20,9 @@
   &__content {
     display: flex;
     flex-direction: column;
-    gap: 25px;
     align-items: center;
     text-align: center;
+    gap: 25px;
 
     @include mobile {
       gap: 30px;
@@ -39,9 +39,9 @@
   // Footer title element
   &__title {
     margin: 0 0 6px;
+    font-weight: 700;
     font-size: 30px;
     line-height: 1.5;
-    font-weight: 700;
     text-transform: uppercase;
 
     @include mobile {
@@ -51,11 +51,11 @@
 
   // Footer phone element
   &__phone {
+    font-weight: 500;
     font-size: 30px;
     line-height: 1.5;
-    font-weight: 500;
-    color: var(--light-color);
     text-decoration: none;
+    color: var(--light-color);
     transition: color 0.3s ease;
 
     &:hover {
@@ -76,9 +76,9 @@
   // Footer social element
   &__social {
     display: flex;
-    gap: 20px;
     align-items: center;
     justify-content: center;
+    gap: 20px;
 
     @include mobile {
       gap: 15px;
@@ -90,15 +90,14 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    border: 1px solid var(--yellow-color);
+    border-radius: 50%;
     width: 45px;
     height: 45px;
     color: var(--yellow-color);
-    border: 1px solid var(--yellow-color);
-    border-radius: 50%;
     transition: all 0.3s ease;
 
     &:hover {
-      color: var(--light-color);
       border-color: var(--pink-color);
       color: var(--pink-color);
 
